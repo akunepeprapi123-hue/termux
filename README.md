@@ -4,18 +4,21 @@ install & salon ini dulu bre!
 
 
 
-pkg install git unzip python -y
-
 git clone https://github.com/akunepeprapi123-hue/termux.git
 
 cd termux
 
-unzip rapizx-ai.zip
+unzip ~/storage/downloads/rapizx-cloud.zip
 
-cd rapizx-ai
+mv rapizx-cloud/* .
 
-python main.py
+rm -r rapizx-cloud
 
+git add -A
+
+git commit -m "RAPIZX CLOUD"
+
+git push
 
 
 LALU ENTER BRE!
